@@ -1,0 +1,20 @@
+{
+  "name": "python_gerrit_api",
+  "package": "python-gerrit-api",
+  "version": "1.0.0",
+  "title": "مكتبة python_gerrit_api — مكتبة gerrit للغة APL للغة APL",
+  "description": "مكتبة gerrit للغة APL. كلمات عربية للغة APL تلف حزمة gerrit.",
+  "entry": "python_gerrit_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-gerrit-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_gerrit_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_gerrit_api"
+}
